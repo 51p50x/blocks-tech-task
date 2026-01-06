@@ -1,0 +1,81 @@
+.controls {
+  display: none;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  flex-direction: column;
+  gap: 6px;
+  padding: 12px;
+  background: transparent;
+  border: none;
+  pointer-events: none;
+}
+
+.controls-row {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  pointer-events: auto;
+}
+
+.control-btn {
+  width: 52px;
+  height: 52px;
+  border: 1.5px solid rgba(255, 255, 255, 0.35);
+  border-radius: 12px;
+  background-color: transparent;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1.4rem;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.control-btn:active {
+  transform: scale(0.92);
+  background-color: rgba(122, 162, 247, 0.4);
+  border-color: rgba(122, 162, 247, 0.8);
+}
+
+.control-btn-secondary {
+  background-color: transparent;
+}
+
+.control-btn-wide {
+  width: 76px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .controls {
+    display: flex;
+  }
+}
+
+@media (pointer: coarse) {
+  .controls {
+    display: flex;
+  }
+}
+
+[data-theme='light'] .control-btn {
+  background-color: transparent;
+  border-color: rgba(0, 0, 0, 0.3);
+  color: rgba(0, 0, 0, 0.7);
+}
+
+[data-theme='light'] .control-btn:active {
+  background-color: rgba(41, 89, 170, 0.3);
+  border-color: rgba(41, 89, 170, 0.8);
+  color: rgba(0, 0, 0, 0.9);
+}
+
+[data-theme='light'] .control-btn-secondary {
+  background-color: transparent;
+}

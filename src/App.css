@@ -1,0 +1,77 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-background);
+}
+
+.game-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  gap: 16px;
+}
+
+.game-layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.board-wrapper {
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+
+.sidebar-desktop {
+  display: block;
+}
+
+.sidebar-mobile {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .game-layout {
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .sidebar-desktop {
+    display: none;
+  }
+
+  .sidebar-mobile {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+  }
+
+  .game-container {
+    padding: 8px;
+    justify-content: flex-start;
+  }
+}
+
+@media (max-height: 700px) and (orientation: landscape) {
+  .game-layout {
+    flex-direction: row;
+  }
+
+  .sidebar-desktop {
+    display: block;
+  }
+
+  .sidebar-mobile {
+    display: none;
+  }
+
+  .game-container {
+    padding: 8px;
+  }
+}

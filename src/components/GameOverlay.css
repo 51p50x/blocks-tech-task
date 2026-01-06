@@ -1,0 +1,140 @@
+.game-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.85);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.overlay-content {
+  text-align: center;
+  padding: 32px;
+  background-color: var(--color-foreground);
+  border-radius: 12px;
+  border: 2px solid var(--color-border);
+  max-width: 90vw;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.overlay-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--color-text);
+  margin: 0 0 16px 0;
+}
+
+.overlay-title.game-over {
+  color: var(--color-cell-Z);
+}
+
+.overlay-subtitle {
+  font-size: 1rem;
+  color: var(--color-accent);
+  margin: 0 0 24px 0;
+}
+
+.overlay-score {
+  font-size: 1.5rem;
+  color: var(--color-accent);
+  margin: 0 0 24px 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.overlay-button {
+  background-color: var(--color-accent);
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 16px 48px;
+  font-size: 1.25rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.overlay-button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 20px rgba(122, 162, 247, 0.4);
+}
+
+.overlay-hint {
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+  margin-top: 16px;
+}
+
+.controls-info {
+  margin-top: 32px;
+  text-align: left;
+}
+
+.controls-info h3 {
+  font-size: 1rem;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin: 0 0 16px 0;
+  text-align: center;
+}
+
+.controls-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.control-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.875rem;
+  color: var(--color-text);
+}
+
+.key {
+  background-color: var(--color-background);
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-family: monospace;
+  font-size: 0.75rem;
+  color: var(--color-accent);
+  min-width: 60px;
+  text-align: center;
+}
+
+.touch-hint {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  margin-top: 16px;
+  text-align: center;
+}
+
+@media (max-width: 480px) {
+  .overlay-content {
+    padding: 24px;
+  }
+
+  .overlay-title {
+    font-size: 2rem;
+  }
+
+  .controls-grid {
+    grid-template-columns: 1fr;
+  }
+}

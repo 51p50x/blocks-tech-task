@@ -1,0 +1,58 @@
+.cell {
+  aspect-ratio: 1;
+  border-radius: 2px;
+  transition: background-color 0.1s ease;
+}
+
+.cell-empty {
+  background-color: var(--color-cell-empty);
+  opacity: 0.3;
+}
+
+.cell-ghost {
+  background-color: var(--color-text-muted);
+  opacity: 0.3;
+  border: 1px dashed var(--color-text-muted);
+}
+
+.cell-I {
+  background-color: var(--color-cell-I);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.2),
+              0 0 8px var(--color-cell-I);
+}
+
+.cell-O {
+  background-color: var(--color-cell-O);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.2),
+              0 0 8px var(--color-cell-O);
+}
+
+.cell-T {
+  background-color: var(--color-cell-T);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.2),
+              0 0 8px var(--color-cell-T);
+}
+
+.cell-S {
+  background-color: var(--color-cell-S);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.2),
+              0 0 8px var(--color-cell-S);
+}
+
+.cell-Z {
+  background-color: var(--color-cell-Z);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.2),
+              0 0 8px var(--color-cell-Z);
+}
+
+.cell-J {
+  background-color: var(--color-cell-J);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.2),
+              0 0 8px var(--color-cell-J);
+}
+
+.cell-L {
+  background-color: var(--color-cell-L);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.2),
+              0 0 8px var(--color-cell-L);
+}
